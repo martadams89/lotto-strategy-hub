@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.5](https://github.com/martadams89/lotto-strategy-hub/compare/v1.2.4...v1.2.5) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update dependency motion to v15 ([#196](https://github.com/martadams89/lotto-strategy-hub/issues/196)) ([d9ab7d0](https://github.com/martadams89/lotto-strategy-hub/commit/d9ab7d08ff9e8c9eeba6e9c9c22cdc0818f9a1af))
+
 ## [1.2.4](https://github.com/martadams89/lotto-strategy-hub/compare/v1.2.3...v1.2.4) (2026-10-04)
 
 
