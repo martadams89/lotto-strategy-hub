@@ -7,20 +7,40 @@
     "group:allNonMajor"
   ],
   "timezone": "Europe/London",
-  "labels": ["dependencies"],
+  "labels": [
+    "dependencies"
+  ],
   "prHourlyLimit": 3,
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true
   },
   "vulnerabilityAlerts": {
-    "labels": ["security"],
+    "labels": [
+      "security"
+    ],
     "automerge": true
   },
   "packageRules": [
     {
-      "description": "Auto-merge everything — major/minor/patch/pin/digest — once required CI is green (lint/typecheck, tests, build). CI is the gate, not semver.",
-      "matchUpdateTypes": ["major", "minor", "patch", "pin", "digest"],
+      "description": "Hold @cloudflare/vite-plugin major bumps: v2 no longer reads wrangler.jsonc and fails the build with 'Found wrangler.jsonc but no cloudflare.config.ts'. Remove once the project has migrated its Cloudflare config to cloudflare.config.ts and the Workers Builds deploy has been verified.",
+      "matchPackageNames": [
+        "@cloudflare/vite-plugin"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "enabled": false
+    },
+    {
+      "description": "Auto-merge everything \u2014 major/minor/patch/pin/digest \u2014 once required CI is green (lint/typecheck, tests, build). CI is the gate, not semver.",
+      "matchUpdateTypes": [
+        "major",
+        "minor",
+        "patch",
+        "pin",
+        "digest"
+      ],
       "automerge": true,
       "platformAutomerge": true
     }
